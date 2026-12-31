@@ -1,5 +1,5 @@
 context:
-  version: "1.8.6"
+  version: "1.8.8"
 
 package:
   name: colgrep
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/lightonai/next-plaid/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e0c222d234683e5b104c3a001a50304dca239a41072be5de3e34ade7d430d212
+  sha256: d971d5215927f1422cd57f730f11b4d1c8f26c686d04342546eca4bd44ebf4ec
 
 build:
   number: 0
